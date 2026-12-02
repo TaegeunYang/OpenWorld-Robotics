@@ -1,0 +1,10 @@
+# Tested with Python 3.10 (macOS arm64, CPU)
+numpy==1.23.5
+torch==1.13.1
+gym==0.15.7
+scipy==1.12.0
+matplotlib==3.8.4
+
+# Python-RVO2 (needed by the ORCA pedestrians) is built from source:
+#   pip install "cython<3" "cmake<4"
+#   git clone https://github.com/sybrenstuvel/Python-RVO2.git && cd Python-RVO2 && git checkout c2c46ba && pip install --no-build-isolation .

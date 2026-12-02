@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/test/
+data/eval/
+.DS_Store
