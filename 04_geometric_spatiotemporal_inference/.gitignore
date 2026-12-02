@@ -1,0 +1,5 @@
+benchmark_dataset/MPI-Sintel-complete.zip
+benchmark_dataset/sintel_raw/
+benchmark_dataset/sintel_benchmark/
+__pycache__/
+*.pyc
