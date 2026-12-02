@@ -1,5 +1,4 @@
-#!/usr/bin/env bash
-set -e
+# run to get data $./starlab_ours.sh
 
 catkin_make
 source devel/setup.bash
