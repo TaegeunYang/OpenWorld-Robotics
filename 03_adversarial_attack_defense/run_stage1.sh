@@ -2,12 +2,6 @@
 # Stage 1 : robustness on CIFAR-10 under FGSM / PGD-20 / PGD-100 / C&W (Linf only).
 # The full 10,000-image test set is evaluated.
 set -o pipefail
-cd "$(dirname "$0")" || exit 1
-checkpoint=checkpoints/stage_1.pth
-if [[ ! -r "$checkpoint" ]]; then
-    printf 'Required model checkpoint is missing or unreadable: %s\n' "$checkpoint" >&2
-    exit 1
-fi
 mkdir -p logs
 
 CURRENT_TIME=$(date "+%Y-%m-%d %H:%M:%S")
