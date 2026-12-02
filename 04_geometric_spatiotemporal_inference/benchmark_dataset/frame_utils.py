@@ -1,3 +1,5 @@
+# ORIGINAL FILE: https://github.com/princeton-vl/RAFT/blob/master/core/utils/frame_utils.py
+
 import numpy as np
 from PIL import Image
 from os.path import *
