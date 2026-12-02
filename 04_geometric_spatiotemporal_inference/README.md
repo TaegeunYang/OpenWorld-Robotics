@@ -71,10 +71,6 @@ pip install torch torchvision numpy scipy opencv-python pillow tqdm
    Average EPE: 2.7127
    ```
 
-## 외부 구현 및 라이선스
-
-영상의 움직임을 추정하는 모델 구현은 [RAFT](https://github.com/princeton-vl/RAFT)를 기반으로 합니다. 원저작자의 저작권 고지와 BSD 3-Clause 라이선스는 [LICENSE](LICENSE)에 있습니다. 움직임 시각화 코드의 저작권 고지와 라이선스는 해당 소스 파일에 포함돼 있습니다.
-
 ## 문의
 
 SGVR Lab., KAIST
